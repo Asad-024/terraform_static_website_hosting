@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arjun Mehta — Cloud &amp; Web Projects</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <nav class="nav">
+    <span class="nav-mark">AM</span>
+    <div class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <div class="hero-grid">
+    <div class="hero-content">
+      <p class="eyebrow">deploying from a bucket near you</p>
+      <h1>Building things,<br>then shipping them<br><em>to the cloud.</em></h1>
+      <p class="hero-sub">I'm a developer learning to design, build, and host web projects on AWS — one static site at a time.</p>
+
+      <div class="terminal" aria-hidden="true">
+        <div class="terminal-bar">
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          <span class="terminal-title">deploy.sh</span>
+        </div>
+        <pre class="terminal-body"><span class="prompt">$</span> aws s3 sync ./site s3://arjun-portfolio --acl public-read
+<span class="ok">✓ upload complete — 12 objects, 340 KB</span>
+<span class="prompt">$</span> curl -I http://arjun-portfolio.s3-website.amazonaws.com
+<span class="ok">HTTP/1.1 200 OK</span></pre>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <svg viewBox="0 0 360 360" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="180" cy="180" r="150" fill="none" stroke="rgba(232,180,79,0.18)" stroke-width="1"/>
+        <circle cx="180" cy="180" r="110" fill="none" stroke="rgba(232,180,79,0.14)" stroke-width="1"/>
+        <path d="M108 190c-20 0-36-15-36-34s16-34 36-34c5-24 26-42 51-42 26 0 47 18 52 42h4c19 0 34 15 34 34s-15 34-34 34H108z"
+              fill="#16332B" stroke="#E8B44F" stroke-width="1.5"/>
+        <g stroke="#E8B44F" stroke-width="2" stroke-linecap="round">
+          <path d="M180 150v70" fill="none"/>
+          <path d="M158 178l22-22 22 22" fill="none"/>
+        </g>
+        <circle cx="180" cy="150" r="3" fill="#E8B44F"/>
+        <g fill="#8FBF9F" opacity="0.85">
+          <rect x="60" y="270" width="10" height="10" rx="2"/>
+          <rect x="80" y="278" width="10" height="10" rx="2"/>
+          <rect x="270" y="80" width="10" height="10" rx="2"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="work" class="work">
+    <h2 class="section-heading"><span class="section-tag">001</span> Selected work</h2>
+
+    <div class="entry">
+      <div class="entry-year">2026</div>
+      <svg class="entry-thumb" viewBox="0 0 64 64" aria-hidden="true">
+        <rect x="1" y="1" width="62" height="62" rx="10" fill="var(--bg-soft)" stroke="var(--line)"/>
+        <polyline points="12,42 24,30 34,38 52,18" fill="none" stroke="#E8B44F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="52" cy="18" r="3" fill="#E8B44F"/>
+      </svg>
+      <div class="entry-body">
+        <h3>Weatherline</h3>
+        <p>A minimal weather dashboard that pulls live data and renders a seven-day forecast as a hand-drawn line chart. Hosted statically on S3, cached through CloudFront.</p>
+        <div class="tags"><span>HTML/CSS</span><span>Vanilla JS</span><span>S3 + CloudFront</span></div>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-year">2026</div>
+      <svg class="entry-thumb" viewBox="0 0 64 64" aria-hidden="true">
+        <rect x="1" y="1" width="62" height="62" rx="10" fill="var(--bg-soft)" stroke="var(--line)"/>
+        <line x1="16" y1="22" x2="48" y2="22" stroke="#8FBF9F" stroke-width="2" stroke-linecap="round"/>
+        <line x1="16" y1="32" x2="48" y2="32" stroke="#8FBF9F" stroke-width="2" stroke-linecap="round"/>
+        <line x1="16" y1="42" x2="36" y2="42" stroke="#8FBF9F" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <div class="entry-body">
+        <h3>Field Notes</h3>
+        <p>A journal-style blog for documenting what I learn about cloud infrastructure, built as flat markdown-to-HTML pages with zero build tooling.</p>
+        <div class="tags"><span>Static Site</span><span>Markdown</span><span>S3</span></div>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-year">2025</div>
+      <svg class="entry-thumb" viewBox="0 0 64 64" aria-hidden="true">
+        <rect x="1" y="1" width="62" height="62" rx="10" fill="var(--bg-soft)" stroke="var(--line)"/>
+        <circle cx="26" cy="32" r="12" fill="none" stroke="#E8B44F" stroke-width="2"/>
+        <circle cx="38" cy="32" r="12" fill="none" stroke="#8FBF9F" stroke-width="2"/>
+      </svg>
+      <div class="entry-body">
+        <h3>Pocket Ledger</h3>
+        <p>A tiny expense tracker that runs entirely client-side, with data kept in the browser session — no backend required.</p>
+        <div class="tags"><span>React</span><span>LocalStorage</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2 class="section-heading"><span class="section-tag">002</span> About</h2>
+    <p class="about-text">I started out writing plain HTML pages and got curious about what happens after you hit save — how a folder of files becomes something the whole world can open in a browser. That curiosity led here: learning AWS S3, static hosting, and the small, satisfying mechanics of deployment.</p>
+  </section>
+</main>
+
+<footer id="contact" class="footer">
+  <div class="footer-inner">
+    <h2>Say hello.</h2>
+    <a class="email" href="mailto:arjun@example.com">arjun@example.com</a>
+    <div class="footer-links">
+      <a href="#">GitHub</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </div>
+  <p class="footer-note">Built with HTML &amp; CSS · hosted on Amazon S3</p>
+</footer>
+
+</body>
+</html>

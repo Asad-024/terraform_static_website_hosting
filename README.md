@@ -11,11 +11,29 @@ This project deploys a portfolio-style static site to S3 static website hosting.
 - Terraform installed
 - Aws CLI with Aws Configure
 
-# Install Provider
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Asad-024/terraform_static_website_hosting.git
+cd terraform_static_website_hosting
 ```
+
+### 2. Initialize Terraform
+
+Downloads the required providers (`aws`, `random`) and prepares the working directory.
+
+```bash
 terraform init
 ```
-# Apply terraform code
+
+### 4. Deploy
+
+```bash
+terraform apply
 ```
+
+Type `yes` when prompted, or skip the prompt:
+
+```bash
 terraform apply -auto-approve
 ```

@@ -26,7 +26,7 @@ Downloads the required providers (`aws`, `random`) and prepares the working dire
 terraform init
 ```
 
-### 4. Deploy
+### 3. Deploy
 
 ```bash
 terraform apply
